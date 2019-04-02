@@ -2,7 +2,7 @@
 
 ### Related fields
 
-- Hash functions: used to represent within a single list of characters of bunch of information
+- Hash functions: used to represent within a single list of characters a bunch of information
 - Cryptography: mainly asymetric, used to prove the ownership of something of the identity of someone.
   - Elliptic curves: secp256k1
 
