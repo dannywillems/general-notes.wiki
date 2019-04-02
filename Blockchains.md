@@ -1,5 +1,13 @@
 ## General information
 
+### Related fields
+
+- Hash functions: used to represent within a single list of characters of bunch of information
+- Cryptography: mainly asymetric, used to prove the ownership of something of the identity of someone.
+  - Elliptic curves: secp256k1
+
+### Different blockchains
+
 | Blockchain Name  | Underlier currency | Main implementation | Consensus algorithm | Elliptic curve | Wiki link |
 | ---------------- | ------------------ | ------------------- | ------------------- | -------------- | --------- |
 | Bitcoin          | BTC                | [Bitcoin core](https://github.com/bitcoin/bitcoin)        | PoW                 | secp256k1      |  |
