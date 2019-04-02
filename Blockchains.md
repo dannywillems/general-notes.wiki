@@ -33,3 +33,7 @@
 | Crypto labs               |           |
 
 ## Bitcoin
+
+## Interesting articles
+
+- [How the bitcoin protocol works](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/): general article about how a crypto currency can be implemented, and the logic behind its construction/implementation.
