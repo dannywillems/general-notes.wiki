@@ -23,8 +23,8 @@
 ## Protocol on blockchain
 | Protocol name    | Underlier blockchain | Main implementation |
 | ---------------- | -------------------- | ------------------- |
-| Omni             | Bitcoin              | ?                   |
-| Lightning Network | Bitcoin ([https://www.coindesk.com/bitcoin-isnt-crypto-adding-lightning-tech-now](others?))
+| Omni             | Bitcoin              | [OmniCore](https://github.com/OmniLayer/omnicore) |
+| Lightning Network | Bitcoin ([https://www.coindesk.com/bitcoin-isnt-crypto-adding-lightning-tech-now](others?)) | [On Bitcoin](https://github.com/lightningnetwork/lnd) |
 
 ## Tezos
 
